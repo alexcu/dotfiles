@@ -1,6 +1,6 @@
 # dotfiles
 
-Config and installs for homebrew, zsh, oh-my-zsh, and git and emacs (among others).
+Config and installs for homebrew, zsh, oh-my-zsh, git, emacs, tmux and ssh hosts (among others).
 
 Begin by:
 

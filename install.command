@@ -82,4 +82,7 @@ install_from_directory "$BASEDIR/emacs" "install.command"
 # tmux
 install_from_directory "$BASEDIR/tmux" "install.command"
 
+# ssh (per-host configs, Included from ~/.ssh/config)
+install_from_directory "$BASEDIR/ssh" "install.command"
+
 echo "All installations completed successfully."
